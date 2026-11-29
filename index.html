@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Current weather, hourly outlook and a 3-day forecast for any city.">
+  <meta name="description" content="Current weather, hourly charts and a 3-day forecast for any city.">
   <title>Weather App</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -40,16 +40,27 @@
             <p id="curRange" class="muted"></p>
           </div>
         </div>
+        <p id="curSummary" class="summary"></p>
       </section>
 
-      <section class="block" aria-labelledby="hourlyTitle">
-        <h2 id="hourlyTitle">Today, hour by hour</h2>
-        <div id="hourly" class="hourly"></div>
+      <section class="block" aria-labelledby="chartTitle">
+        <h2 id="chartTitle">Hour by hour</h2>
+        <div class="tabs" role="tablist" aria-label="Chart type">
+          <button type="button" role="tab" data-chart="temp" aria-selected="true">Temperature</button>
+          <button type="button" role="tab" data-chart="rain" aria-selected="false">Precipitation</button>
+          <button type="button" role="tab" data-chart="wind" aria-selected="false">Wind</button>
+        </div>
+        <div id="chartWrap" class="chart-wrap"></div>
       </section>
 
       <section class="block" aria-labelledby="forecastTitle">
         <h2 id="forecastTitle">3-day forecast</h2>
-        <ul id="forecast" class="forecast"></ul>
+        <div id="forecast" class="days" role="tablist" aria-label="Forecast days"></div>
+      </section>
+
+      <section class="block" aria-labelledby="sunTitle">
+        <h2 id="sunTitle">Sun and moon</h2>
+        <div id="sun" class="sun"></div>
       </section>
 
       <section class="block" aria-labelledby="detailsTitle">
