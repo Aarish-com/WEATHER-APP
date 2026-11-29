@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Current weather, hourly outlook and a 3-day forecast for any city.">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="clear" data-time="day">
+  <main class="app">
+    <header class="topbar">
+      <form id="searchForm" class="search" role="search">
+        <label class="sr-only" for="cityInput">City name</label>
+        <input id="cityInput" type="search" placeholder="Search for a city" autocomplete="off" maxlength="80">
+        <button type="submit" class="btn btn-primary">Search</button>
+        <button type="button" id="locBtn" class="btn btn-icon" title="Use my location" aria-label="Use my location">📍</button>
+      </form>
+      <div class="units" role="group" aria-label="Temperature units">
+        <button type="button" class="unit" data-unit="C" aria-pressed="true">°C</button>
+        <button type="button" class="unit" data-unit="F" aria-pressed="false">°F</button>
+      </div>
+    </header>
+
+    <div id="recent" class="recent" aria-label="Recent searches"></div>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section id="weather" hidden>
+      <section class="hero" aria-labelledby="placeName">
+        <div class="place">
+          <h1 id="placeName"></h1>
+          <p id="placeSub"></p>
+        </div>
+        <div class="now">
+          <p class="temp"><span id="curTemp"></span><span id="curUnit" class="temp-unit"></span></p>
+          <div class="now-meta">
+            <span id="curIcon" class="now-icon" aria-hidden="true"></span>
+            <p id="curDesc" class="now-desc"></p>
+            <p id="curFeels" class="muted"></p>
+            <p id="curRange" class="muted"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="hourlyTitle">
+        <h2 id="hourlyTitle">Today, hour by hour</h2>
+        <div id="hourly" class="hourly"></div>
+      </section>
+
+      <section class="block" aria-labelledby="forecastTitle">
+        <h2 id="forecastTitle">3-day forecast</h2>
+        <ul id="forecast" class="forecast"></ul>
+      </section>
+
+      <section class="block" aria-labelledby="detailsTitle">
+        <h2 id="detailsTitle">Right now</h2>
+        <dl id="stats" class="stats"></dl>
+      </section>
+    </section>
+
+    <footer class="foot">Weather data from <a href="https://wttr.in" target="_blank" rel="noopener">wttr.in</a></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

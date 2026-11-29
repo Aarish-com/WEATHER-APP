@@ -1,24 +1,25 @@
-# Weather App 🌤️
+# Weather App
 
-A simple web-based weather application that fetches real-time weather data for any city using a public API and displays temperature, conditions, humidity, and wind speed.
+A lightweight weather app built with plain HTML, CSS and JavaScript. Search any city (or use your location) to see current conditions, an hour-by-hour outlook and a 3-day forecast. Data comes from the free [wttr.in](https://wttr.in) API, so there is no API key to set up.
 
 ## Features
 
-- 🔍 Search weather by city name
-- 🌡️ Real-time temperature (°C)
-- ☁️ Current weather conditions
-- 💧 Humidity levels
-- 💨 Wind speed
+- Current temperature, feels-like, humidity, wind, pressure, visibility, UV index, cloud cover, sunrise and sunset
+- Hour-by-hour outlook for today and a 3-day forecast with temperature range bars and rain chance
+- Switch between °C and °F (your choice is remembered)
+- Use my location (📍) with browser geolocation
+- Recent searches, and the last city loads automatically next time
+- Background changes with the weather and with day or night at the searched place
+- Search works with the Enter key, handles unknown cities and slow networks, and never inserts API text as HTML
 
-## Tech Stack
+## Run it
 
-- HTML
-- CSS
-- JavaScript (Vanilla)
-- [wttr.in](https://wttr.in) API for live weather data
+Open `index.html` in a browser, or publish the repo with GitHub Pages.
 
-## How to Run
+## Files
 
-1. Clone the repository
-   ```bash
-   git clone https://github.com/Aarish-com/WEATHER-APP.git
+| File | Purpose |
+| --- | --- |
+| `index.html` | Page structure |
+| `style.css` | Layout and weather themes |
+| `script.js` | Fetching, rendering and settings |
